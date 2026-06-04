@@ -49,4 +49,4 @@ Libraries used:
 4. Run the cells sequentially to observe the data processing, model training, and final results.
 
 ## Author
-Sadmaan Sakib
+Sadman Sakib
